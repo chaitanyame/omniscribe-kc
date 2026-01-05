@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OmniScribe - Recording Detail</title>
+<script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;type=content-script&amp;dmn=contribution.usercontent.google.com&amp;url=https%3A%2F%2Fcontribution.usercontent.google.com%2Fdownload%3Fc%3DCgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzc1Y2NjMjVmNmIwZDQ0NDI5NmRkZjFhNzMxMjNmMWRkEgsSBxD2-4Xl3QkYAZIBIwoKcHJvamVjdF9pZBIVQhMzNzE5NTAzNjI4NDExNTg0NTI2%26filename%3D%26opi%3D89354086&amp;app=chrome.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1&amp;stealth=1&amp;st-dnt"></script><script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;name=AdGuard%20Extra&amp;type=user-script"></script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "primary-dark": "#0f4bc4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }#tab-transcript:checked ~ .tab-content-transcript {
+            display: block;
+        }
+        #tab-insights:checked ~ .tab-content-insights {
+            display: block;
+        }
+        #tab-transcript:checked ~ .tabs-nav label[for="tab-transcript"] {
+            border-bottom-color: #135bec;
+            color: #135bec;
+        }
+        #tab-insights:checked ~ .tabs-nav label[for="tab-insights"] {
+            border-bottom-color: #135bec;
+            color: #135bec;
+        }.waveform-bar {
+            animation: pulse-height 2s infinite ease-in-out;
+            animation-play-state: paused;
+        }
+        .playing .waveform-bar {
+            animation-play-state: running;
+        }
+        @keyframes pulse-height {
+            0%, 100% { transform: scaleY(1); }
+            50% { transform: scaleY(1.5); }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased transition-colors duration-200 flex flex-col min-h-screen">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined text-[28px]">graphic_eq</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold tracking-tight">OmniScribe</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="size-9 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden flex items-center justify-center hover:ring-2 hover:ring-primary/20 transition-all">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-xl">person</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center py-6 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-6xl flex flex-col gap-6">
+<a class="inline-flex items-center gap-2 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-primary transition-colors text-sm font-medium self-start" href="#">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+            Back to Dashboard
+        </a>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+<div class="flex-1">
+<h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mb-3">Biology 101 - Week 3: Cell Structure</h1>
+<div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span class="font-medium text-slate-700 dark:text-slate-300">Classroom Lecture</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>Oct 24, 2023</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>45m 12s</span>
+</div>
+<div class="flex items-center gap-2 px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-900/50">
+<span class="material-symbols-outlined text-[16px] text-emerald-600 dark:text-emerald-400">check_circle</span>
+<span class="text-xs font-semibold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">Processed</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="h-10 px-4 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+                    Edit
+                </button>
+<div class="relative group">
+<button class="h-10 px-4 rounded-lg bg-primary hover:bg-primary-dark text-white text-sm font-medium shadow-sm transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">ios_share</span>
+                        Export
+                        <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<div class="absolute right-0 top-full mt-2 w-48 bg-white dark:bg-slate-800 rounded-lg shadow-xl border border-slate-100 dark:border-slate-700 hidden group-hover:block z-20">
+<div class="py-1">
+<a class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700" href="#">Export as PDF</a>
+<a class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700" href="#">Export as Markdown</a>
+<a class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700" href="#">Export as JSON</a>
+<a class="block px-4 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700" href="#">Export as TXT</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-4 sm:p-5 flex flex-col sm:flex-row items-center gap-5">
+<button class="size-12 rounded-full bg-primary hover:bg-primary-dark text-white flex items-center justify-center shadow-lg shadow-primary/20 transition-transform hover:scale-105 flex-shrink-0">
+<span class="material-symbols-outlined text-2xl ml-0.5">play_arrow</span>
+</button>
+<div class="flex-1 w-full flex flex-col gap-2">
+<div class="h-10 flex items-center gap-0.5 w-full opacity-60">
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-3"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-5"></div>
+<div class="w-1 bg-primary rounded-full h-8"></div>
+<div class="w-1 bg-primary rounded-full h-6"></div>
+<div class="w-1 bg-primary rounded-full h-4"></div>
+<div class="w-1 bg-primary rounded-full h-7"></div>
+<div class="w-1 bg-primary rounded-full h-9"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-5"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-3"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-4"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-2"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-6"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-8"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-4"></div>
+<div class="w-1 bg-slate-300 dark:bg-slate-600 rounded-full h-3"></div>
+<div class="flex-1 h-0.5 bg-slate-200 dark:bg-slate-700 rounded relative">
+<div class="absolute left-0 top-0 bottom-0 w-[35%] bg-primary rounded"></div>
+<div class="absolute left-[35%] top-1/2 -translate-y-1/2 size-3 bg-white border-2 border-primary rounded-full shadow cursor-pointer hover:scale-125 transition-transform"></div>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<span>15:42</span>
+<span>45:12</span>
+</div>
+</div>
+<div class="flex items-center gap-2 sm:gap-4 border-l border-slate-200 dark:border-slate-800 pl-2 sm:pl-4 sm:ml-2">
+<button class="text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1 rounded transition-colors">1x</button>
+<div class="group relative flex items-center">
+<button class="text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">volume_up</span>
+</button>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 hidden group-hover:block bg-white dark:bg-slate-800 p-2 rounded shadow-lg border border-slate-100 dark:border-slate-700">
+<div class="h-24 w-1 bg-slate-200 dark:bg-slate-700 rounded relative mx-auto">
+<div class="absolute bottom-0 w-full bg-primary h-[70%] rounded-b"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col min-h-[600px]">
+<input class="hidden" id="tab-transcript" name="content-tabs" type="radio"/>
+<input checked="" class="hidden" id="tab-insights" name="content-tabs" type="radio"/>
+<div class="flex border-b border-slate-200 dark:border-slate-800 tabs-nav">
+<label class="cursor-pointer px-8 py-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-all" for="tab-transcript">
+                    Transcript
+                </label>
+<label class="cursor-pointer px-8 py-4 text-sm font-semibold border-b-2 border-transparent text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 transition-all" for="tab-insights">
+                    Insights
+                </label>
+<div class="flex-1"></div>
+<div class="pr-4 flex items-center">
+<button class="text-xs text-primary font-medium hover:underline flex items-center gap-1 opacity-0 pointer-events-none transition-opacity duration-200" style="opacity: var(--show-regen, 0);">
+<span class="material-symbols-outlined text-[16px]">refresh</span> Regenerate
+                    </button>
+</div>
+</div>
+<div class="tab-content-transcript hidden flex-1 p-0">
+<div class="h-full flex flex-col">
+<div class="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800/50 border-b border-slate-100 dark:border-slate-800">
+<div class="relative w-full max-w-sm">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-slate-400 text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 text-sm rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Search transcript..." type="text"/>
+</div>
+<button class="text-slate-500 hover:text-primary text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">download</span> Download
+                        </button>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-6">
+<div class="flex gap-4 group">
+<div class="w-16 flex-shrink-0 text-xs font-mono text-slate-400 pt-1 group-hover:text-primary transition-colors cursor-pointer">00:15</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-slate-900 dark:text-white mb-1">Professor Smith</p>
+<p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">Alright, let's settle down. Today we are diving into the structure of the cell. It's the fundamental unit of life, as you all know from the reading.</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-16 flex-shrink-0 text-xs font-mono text-slate-400 pt-1 group-hover:text-primary transition-colors cursor-pointer">00:42</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-indigo-600 dark:text-indigo-400 mb-1">Student (Sarah)</p>
+<p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">Is this going to be on the midterm? specifically the organelles?</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-16 flex-shrink-0 text-xs font-mono text-slate-400 pt-1 group-hover:text-primary transition-colors cursor-pointer">00:48</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-slate-900 dark:text-white mb-1">Professor Smith</p>
+<p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">Yes, absolutely. The mitochondria, the nucleus, the ribosomes - you need to know their functions inside and out.</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-16 flex-shrink-0 text-xs font-mono text-slate-400 pt-1 group-hover:text-primary transition-colors cursor-pointer">01:12</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-slate-900 dark:text-white mb-1">Professor Smith</p>
+<p class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">Now, let's start with the cell membrane. Think of it as the gatekeeper. It controls what enters and exits the cell.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="tab-content-insights hidden flex-1 bg-slate-50/50 dark:bg-slate-900/50 p-6 sm:p-8 overflow-y-auto">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">AI Generated Insights</h3>
+</div>
+<button class="text-sm text-primary font-medium hover:bg-primary/5 px-3 py-1.5 rounded-lg border border-primary/20 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+                        Regenerate
+                    </button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-3 bg-white dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Executive Summary</h4>
+<p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                            This lecture covers the fundamental structure of the cell, emphasizing the importance of organelles for the upcoming midterm. Professor Smith focuses on the cell membrane's role as a gatekeeper and details the specific functions of the mitochondria (energy production) and the nucleus (genetic control).
+                        </p>
+</div>
+<div class="lg:col-span-2 bg-white dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Key Takeaways</h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-[20px] mt-0.5">check_small</span>
+<span class="text-slate-700 dark:text-slate-300 text-sm">Cell structure and organelle functions are a primary focus for the midterm exam.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-[20px] mt-0.5">check_small</span>
+<span class="text-slate-700 dark:text-slate-300 text-sm">The <strong>Cell Membrane</strong> acts as a selective barrier, controlling substance movement.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-[20px] mt-0.5">check_small</span>
+<span class="text-slate-700 dark:text-slate-300 text-sm"><strong>Mitochondria</strong> are described as the "powerhouse" responsible for ATP production.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-emerald-500 text-[20px] mt-0.5">check_small</span>
+<span class="text-slate-700 dark:text-slate-300 text-sm">The <strong>Nucleus</strong> contains DNA and coordinates cell activities like growth and reproduction.</span>
+</li>
+</ul>
+</div>
+<div class="lg:col-span-1 bg-white dark:bg-slate-800 p-6 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Definitions</h4>
+<div class="space-y-4">
+<div>
+<span class="block text-sm font-bold text-slate-900 dark:text-white">Organelle</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Specialized structures within a living cell.</span>
+</div>
+<div class="w-full border-t border-slate-100 dark:border-slate-700"></div>
+<div>
+<span class="block text-sm font-bold text-slate-900 dark:text-white">Mitochondria</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Organelle where respiration and energy production occur.</span>
+</div>
+<div class="w-full border-t border-slate-100 dark:border-slate-700"></div>
+<div>
+<span class="block text-sm font-bold text-slate-900 dark:text-white">Ribosome</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Particle consisting of RNA, site of protein synthesis.</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 bg-indigo-50 dark:bg-indigo-900/20 p-5 rounded-xl border border-indigo-100 dark:border-indigo-900/50 flex items-start gap-4">
+<div class="p-2 bg-indigo-100 dark:bg-indigo-800 rounded-lg text-indigo-600 dark:text-indigo-300">
+<span class="material-symbols-outlined">assignment</span>
+</div>
+<div>
+<h4 class="font-bold text-indigo-900 dark:text-indigo-200 text-sm">Suggested Action Item</h4>
+<p class="text-indigo-800 dark:text-indigo-300 text-sm mt-1">Review Chapter 4 diagrams before the next lab session on Tuesday.</p>
+</div>
+<button class="ml-auto text-xs font-semibold bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 px-3 py-2 rounded border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-50 dark:hover:bg-slate-700 transition-colors">
+                            Add to Tasks
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="py-6 text-center mt-auto border-t border-slate-200 dark:border-slate-800">
+<p class="text-xs text-slate-400 dark:text-slate-600">© 2023 OmniScribe Inc. All rights reserved.</p>
+</footer>
+
+</body></html>

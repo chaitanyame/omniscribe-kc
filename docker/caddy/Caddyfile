@@ -1,0 +1,56 @@
+{
+    # Global options
+    auto_https off
+    # Debug mode for troubleshooting
+    log
+}
+
+# Frontend (Next.js)
+http://omniscribe-kilocode.localhost:80 {
+    bind 0.0.0.0
+    reverse_proxy frontend:3000
+    header {
+        # Security headers
+        X-Content-Type-Options nosniff
+        X-Frame-Options SAMEORIGIN
+        X-XSS-Protection "1; mode=block"
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+}
+
+# Backend API
+http://api.omniscribe-kilocode.localhost:80 {
+    bind 0.0.0.0
+    reverse_proxy omniscribe-kilocode-backend:8000
+    header {
+        # CORS headers
+        Access-Control-Allow-Origin "http://omniscribe-kilocode.localhost,http://localhost:3000"
+        Access-Control-Allow-Methods "GET, POST, PUT, PATCH, DELETE, OPTIONS"
+        Access-Control-Allow-Headers "Authorization, Content-Type, Idempotency-Key"
+        Access-Control-Max-Age "100"
+        Vary "Origin"
+        
+        # Security headers
+        X-Content-Type-Options nosniff
+        X-Frame-Options SAMEORIGIN
+        X-XSS-Protection "1; mode=block"
+    }
+    
+    # Handle OPTIONS preflight requests
+    @options {
+        method OPTIONS
+    }
+    respond @options 204
+}
+
+# Auth (GoTrue)
+http://auth.omniscribe-kilocode.localhost:80 {
+    bind 0.0.0.0
+    reverse_proxy gotrue:9999
+    header {
+        # Security headers
+        X-Content-Type-Options nosniff
+        X-Frame-Options SAMEORIGIN
+        X-XSS-Protection "1; mode=block"
+    }
+}

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OmniScribe - Turn Recordings into Actionable Notes</title>
+<script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;type=content-script&amp;dmn=contribution.usercontent.google.com&amp;url=https%3A%2F%2Fcontribution.usercontent.google.com%2Fdownload%3Fc%3DCgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzNkNGZhMTk1ODRmMjRhYjU5MDQ0ZTk2YzFkYzkwZDEwEgsSBxD2-4Xl3QkYAZIBIwoKcHJvamVjdF9pZBIVQhMzNzE5NTAzNjI4NDExNTg0NTI2%26filename%3D%26opi%3D89354086&amp;app=chrome.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1&amp;stealth=1&amp;st-dnt"></script><script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;name=AdGuard%20Extra&amp;type=user-script"></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full border-b border-[#e7ebf3] dark:border-[#2b3a55] bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4 text-[#0d121b] dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-size: 32px;">graphic_eq</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">OmniScribe</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-center gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary" href="#">Features</a>
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary" href="#">Templates</a>
+<a class="text-sm font-medium hover:text-primary transition-colors dark:text-gray-300 dark:hover:text-primary" href="#">Pricing</a>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<button class="hidden sm:flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 border border-[#cfd7e7] dark:border-[#3e4c63] bg-transparent text-[#0d121b] dark:text-white text-sm font-bold hover:bg-gray-100 dark:hover:bg-[#1e2a3b] transition-colors">
+                        Log In
+                    </button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-colors shadow-sm">
+                        Sign Up
+                    </button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative px-4 py-16 md:py-24 flex flex-col items-center justify-center text-center max-w-[1440px] mx-auto w-full">
+<div class="max-w-[900px] flex flex-col items-center gap-6 z-10">
+<div class="inline-flex items-center rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary dark:text-blue-400 dark:bg-primary/10 mb-2">
+<span class="mr-1">✨</span> New: AI Action Items Extraction
+                </div>
+<h1 class="text-4xl md:text-6xl lg:text-7xl font-black leading-tight tracking-[-0.033em] text-[#0d121b] dark:text-white">
+                    Turn Recordings into <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Actionable Notes</span>
+</h1>
+<h2 class="text-lg md:text-xl text-[#4c669a] dark:text-gray-400 font-normal leading-relaxed max-w-[640px]">
+                    Record audio, get instant transcripts, and let AI summarize your meetings, lectures, and interviews in seconds.
+                </h2>
+<div class="flex flex-col sm:flex-row gap-3 mt-4 w-full justify-center">
+<button class="h-12 px-8 rounded-lg bg-primary text-white text-base font-bold hover:bg-primary/90 transition-all shadow-lg hover:shadow-primary/25 flex items-center justify-center gap-2">
+                        Get Started Free
+                        <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="h-12 px-8 rounded-lg bg-white dark:bg-[#1e2a3b] border border-[#cfd7e7] dark:border-[#3e4c63] text-[#0d121b] dark:text-white text-base font-bold hover:bg-gray-50 dark:hover:bg-[#2b3a55] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+                        See how it works
+                    </button>
+</div>
+</div>
+<!-- Abstract Dashboard/Waveform Graphic -->
+<div class="mt-16 w-full max-w-[1080px] rounded-xl border border-[#e7ebf3] dark:border-[#2b3a55] shadow-2xl overflow-hidden bg-white dark:bg-[#151e2d]">
+<div class="h-10 bg-[#f8f9fc] dark:bg-[#1e2a3b] border-b border-[#e7ebf3] dark:border-[#2b3a55] flex items-center px-4 gap-2">
+<div class="size-3 rounded-full bg-[#ff5f57]"></div>
+<div class="size-3 rounded-full bg-[#febc2e]"></div>
+<div class="size-3 rounded-full bg-[#28c840]"></div>
+</div>
+<div class="relative h-[300px] md:h-[500px] bg-cover bg-center" data-alt="Abstract dashboard interface showing audio waveform and transcribed text blocks" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCeAsYOMvR96mCNI2UUHgjn0PFSgu0JeZecNThyJ-XzcUenb_m1MIQduT3Hs8zkZ6mvqVDbVveATgMWKl-yGhVyo6cU-NEqSb8AChfl53q8jxvQdnnWEdMe_O65uSTroQWHekpS4MEK7f_LSMH1ZLM3x8EdnnQFtpwZap67CDf1_JCOX9X2Gjic94sUyHZqfkP6G6RU_xx5RJ84bcZr7GkyZrP1XlKkOBLH4t1euMa2Cv7uJtMC8x1mHJHhbodxVez8Fr-bc3wP8T8');">
+<div class="absolute inset-0 bg-gradient-to-t from-white dark:from-[#151e2d] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 flex flex-col items-center">
+<div class="w-full max-w-[600px] h-24 bg-white/90 dark:bg-[#1e2a3b]/90 backdrop-blur-md rounded-lg shadow-lg flex items-center px-6 justify-between mb-8 border border-[#e7ebf3] dark:border-[#3e4c63]">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-red-500/10 flex items-center justify-center text-red-500 animate-pulse">
+<span class="material-symbols-outlined">mic</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-sm">Recording...</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">00:04:23 / 00:30:00</span>
+</div>
+</div>
+<div class="hidden sm:flex gap-1 h-8 items-end">
+<div class="w-1 bg-primary h-4 rounded-full"></div>
+<div class="w-1 bg-primary h-6 rounded-full"></div>
+<div class="w-1 bg-primary h-3 rounded-full"></div>
+<div class="w-1 bg-primary h-8 rounded-full"></div>
+<div class="w-1 bg-primary h-5 rounded-full"></div>
+<div class="w-1 bg-primary h-2 rounded-full"></div>
+<div class="w-1 bg-primary h-6 rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-20 px-4 bg-white dark:bg-[#151e2d] border-y border-[#e7ebf3] dark:border-[#2b3a55]">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold tracking-tight mb-4">Everything you need for perfect notes</h2>
+<p class="text-[#4c669a] dark:text-gray-400 text-lg max-w-[600px] mx-auto">From recording to analysis, we handle the entire workflow seamlessly so you can focus on listening.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="p-6 rounded-xl border border-[#e7ebf3] dark:border-[#2b3a55] bg-background-light dark:bg-[#1e2a3b] hover:border-primary/50 transition-colors group">
+<div class="size-12 rounded-lg bg-blue-100 dark:bg-blue-900/30 text-primary flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">mic</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Capture Everywhere</h3>
+<p class="text-[#4c669a] dark:text-gray-400 leading-relaxed">
+                            High-quality audio recording directly from your browser. No software installation needed. Works on mobile too.
+                        </p>
+</div>
+<!-- Feature 2 -->
+<div class="p-6 rounded-xl border border-[#e7ebf3] dark:border-[#2b3a55] bg-background-light dark:bg-[#1e2a3b] hover:border-primary/50 transition-colors group">
+<div class="size-12 rounded-lg bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">description</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Human-Level Transcription</h3>
+<p class="text-[#4c669a] dark:text-gray-400 leading-relaxed">
+                            Get 99% accurate text from your audio files in seconds. Identify different speakers automatically.
+                        </p>
+</div>
+<!-- Feature 3 -->
+<div class="p-6 rounded-xl border border-[#e7ebf3] dark:border-[#2b3a55] bg-background-light dark:bg-[#1e2a3b] hover:border-primary/50 transition-colors group">
+<div class="size-12 rounded-lg bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">psychology</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Smart Insights</h3>
+<p class="text-[#4c669a] dark:text-gray-400 leading-relaxed">
+                            Let AI generate concise summaries, extract key action items, and highlight important dates automatically.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Templates Section -->
+<section class="py-20 px-4 bg-background-light dark:bg-background-dark">
+<div class="max-w-[1200px] mx-auto flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex-1 text-left">
+<h2 class="text-3xl md:text-4xl font-black tracking-tight mb-6">Built for every recording</h2>
+<p class="text-[#4c669a] dark:text-gray-400 text-lg mb-8 leading-relaxed">
+                        OmniScribe adapts to your context. Whether you're a student capturing a lecture or a manager running a sprint review, our templates ensure you get the right structure.
+                    </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<span class="text-base font-medium">Customizable summary lengths</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<span class="text-base font-medium">Export to Notion, Google Docs, &amp; PDF</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<span class="text-base font-medium">Searchable audio database</span>
+</li>
+</ul>
+<button class="flex items-center text-primary font-bold hover:underline gap-1">
+                        View all templates <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 w-full">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Template Card 1 -->
+<div class="group bg-white dark:bg-[#1e2a3b] p-5 rounded-xl border border-[#e7ebf3] dark:border-[#3e4c63] hover:border-primary transition-all cursor-pointer shadow-sm hover:shadow-md">
+<div class="flex justify-between items-start mb-3">
+<div class="p-2 bg-orange-100 dark:bg-orange-900/20 rounded-lg text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary">arrow_outward</span>
+</div>
+<h4 class="font-bold text-lg mb-1">Classroom Lecture</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Structured for definitions, key concepts, and exam hints.</p>
+</div>
+<!-- Template Card 2 -->
+<div class="group bg-white dark:bg-[#1e2a3b] p-5 rounded-xl border border-[#e7ebf3] dark:border-[#3e4c63] hover:border-primary transition-all cursor-pointer shadow-sm hover:shadow-md">
+<div class="flex justify-between items-start mb-3">
+<div class="p-2 bg-blue-100 dark:bg-blue-900/20 rounded-lg text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary">arrow_outward</span>
+</div>
+<h4 class="font-bold text-lg mb-1">Meeting Minutes</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Captures decisions, action items, and assignees clearly.</p>
+</div>
+<!-- Template Card 3 -->
+<div class="group bg-white dark:bg-[#1e2a3b] p-5 rounded-xl border border-[#e7ebf3] dark:border-[#3e4c63] hover:border-primary transition-all cursor-pointer shadow-sm hover:shadow-md">
+<div class="flex justify-between items-start mb-3">
+<div class="p-2 bg-pink-100 dark:bg-pink-900/20 rounded-lg text-pink-600 dark:text-pink-400">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary">arrow_outward</span>
+</div>
+<h4 class="font-bold text-lg mb-1">Brainstorming</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Organizes chaotic ideas into themes and potential next steps.</p>
+</div>
+<!-- Template Card 4 -->
+<div class="group bg-white dark:bg-[#1e2a3b] p-5 rounded-xl border border-[#e7ebf3] dark:border-[#3e4c63] hover:border-primary transition-all cursor-pointer shadow-sm hover:shadow-md">
+<div class="flex justify-between items-start mb-3">
+<div class="p-2 bg-indigo-100 dark:bg-indigo-900/20 rounded-lg text-indigo-600 dark:text-indigo-400">
+<span class="material-symbols-outlined">record_voice_over</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary">arrow_outward</span>
+</div>
+<h4 class="font-bold text-lg mb-1">User Interview</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Highlights pain points, feature requests, and user sentiment.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section -->
+<section class="py-24 px-4 bg-white dark:bg-[#151e2d] border-t border-[#e7ebf3] dark:border-[#2b3a55]">
+<div class="max-w-[1000px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold mb-4">How it works</h2>
+<p class="text-[#4c669a] dark:text-gray-400">Three simple steps to productivity.</p>
+</div>
+<div class="relative flex flex-col md:flex-row justify-between items-start gap-8">
+<!-- Connecting Line (Desktop) -->
+<div class="hidden md:block absolute top-[24px] left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-gray-200 via-primary/50 to-gray-200 dark:from-gray-700 dark:via-primary/50 dark:to-gray-700 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex-1 flex flex-col items-center text-center">
+<div class="size-14 rounded-full bg-white dark:bg-[#1e2a3b] border-2 border-primary text-primary flex items-center justify-center mb-6 shadow-sm font-bold text-xl">1</div>
+<h3 class="text-lg font-bold mb-2">Record or Upload</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 max-w-[250px]">Start recording with one click or upload your existing audio/video files.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex-1 flex flex-col items-center text-center">
+<div class="size-14 rounded-full bg-white dark:bg-[#1e2a3b] border-2 border-primary text-primary flex items-center justify-center mb-6 shadow-sm font-bold text-xl">2</div>
+<h3 class="text-lg font-bold mb-2">AI Processing</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 max-w-[250px]">Our engine transcribes speech and extracts key points in seconds.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex-1 flex flex-col items-center text-center">
+<div class="size-14 rounded-full bg-white dark:bg-[#1e2a3b] border-2 border-primary text-primary flex items-center justify-center mb-6 shadow-sm font-bold text-xl">3</div>
+<h3 class="text-lg font-bold mb-2">Review &amp; Export</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 max-w-[250px]">Edit your notes if needed and export them to your favorite tools.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 px-4 bg-background-light dark:bg-background-dark">
+<div class="max-w-[1000px] mx-auto rounded-2xl bg-primary px-8 py-16 text-center text-white relative overflow-hidden">
+<!-- Abstract Pattern Background -->
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h2 class="text-3xl md:text-5xl font-black mb-6 tracking-tight">Ready to boost your productivity?</h2>
+<p class="text-lg md:text-xl text-blue-100 mb-8 max-w-[600px]">Join thousands of students and professionals using OmniScribe today.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<button class="h-12 px-8 rounded-lg bg-white text-primary text-base font-bold hover:bg-gray-100 transition-colors shadow-lg w-full sm:w-auto">
+                            Get Started Free
+                        </button>
+<button class="h-12 px-8 rounded-lg bg-primary border border-white/30 text-white text-base font-bold hover:bg-white/10 transition-colors w-full sm:w-auto">
+                            View Pricing
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#101622] border-t border-[#e7ebf3] dark:border-[#2b3a55] py-12 px-4">
+<div class="max-w-[1200px] mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+<div class="col-span-2 lg:col-span-2 pr-8">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary" style="font-size: 24px;">graphic_eq</span>
+<span class="text-lg font-bold tracking-tight">OmniScribe</span>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-6 max-w-[300px]">
+                            Empowering learning and collaboration through intelligent audio intelligence.
+                        </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">GitHub</span>
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-[#0d121b] dark:text-white">Product</h4>
+<ul class="flex flex-col gap-3 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Features</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Pricing</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Integrations</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Updates</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-[#0d121b] dark:text-white">Company</h4>
+<ul class="flex flex-col gap-3 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">About</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-[#0d121b] dark:text-white">Legal</h4>
+<ul class="flex flex-col gap-3 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-[#e7ebf3] dark:border-[#2b3a55] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-400">© 2024 OmniScribe Inc. All rights reserved.</p>
+<div class="flex items-center gap-4">
+<span class="text-xs text-gray-400 flex items-center gap-1">
+<span class="size-2 rounded-full bg-green-500"></span>
+                            All systems operational
+                        </span>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

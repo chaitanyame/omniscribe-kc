@@ -1,0 +1,19 @@
+# Shared dependencies with backend
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# HTTP client
+httpx==0.26.0
+aiohttp==3.9.1
+
+# S3/R2 client
+boto3==1.34.34
+
+# Background jobs
+apscheduler==3.10.4
+
+# Utilities
+pytz==2023.3.post1

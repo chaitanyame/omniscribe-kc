@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OmniScribe Dashboard</title>
+<script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;type=content-script&amp;dmn=contribution.usercontent.google.com&amp;url=https%3A%2F%2Fcontribution.usercontent.google.com%2Fdownload%3Fc%3DCgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2M4NmEwMWM1MjI4YjRhMTZiNTBjNjdjMDI0NmQzYjYzEgsSBxD2-4Xl3QkYAZIBIwoKcHJvamVjdF9pZBIVQhMzNzE5NTAzNjI4NDExNTg0NTI2%26filename%3D%26opi%3D89354086&amp;app=chrome.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1&amp;stealth=1&amp;st-dnt"></script><script type="text/javascript" nonce="5b7cb8f07f994222bd2ec5f496b" src="//local.adguard.org?ts=1767238050497&amp;name=AdGuard%20Extra&amp;type=user-script"></script><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white overflow-hidden h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-surface-light dark:bg-surface-dark px-6 py-3 shrink-0 z-20">
+<div class="flex items-center gap-8 w-1/3">
+<div class="flex items-center gap-2 text-slate-900 dark:text-white">
+<div class="size-8 text-primary flex items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-2xl">graphic_eq</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">OmniScribe</h2>
+</div>
+</div>
+<div class="flex w-1/3 justify-center">
+<label class="flex flex-col min-w-40 h-10 w-full max-w-md relative group">
+<div class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 border-none bg-slate-100 dark:bg-slate-800 focus:bg-white dark:focus:bg-slate-900 h-full placeholder:text-slate-400 px-4 pl-10 text-sm font-normal leading-normal transition-all" placeholder="Search recordings..." value=""/>
+</label>
+</div>
+<div class="flex w-1/3 justify-end items-center gap-4">
+<button class="flex items-center justify-center gap-2 overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span class="truncate">New Recording</span>
+</button>
+<div class="h-8 w-px bg-slate-200 dark:bg-slate-700 mx-2"></div>
+<button class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-transparent hover:ring-primary/20 transition-all cursor-pointer relative" data-alt="User profile avatar showing a smiling person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLA9uK0k5uOiRItK7n3EKo6MZOtWv8FNaF5v65PzqNnr4R_hxNibXvFBFaYUaakQNheYJWH4cZnDpe5RkGVMhxI0OJfKY0h_fQdQWskrlcuCrNy5Y0pLqIR8PooEJhR6wDPAEyxoXRxA2ww46Q1Z0_StlnHePfxolyqUkN7E-Gn4UVp1GPl8AUrCMqyFzCN0NaG1dENhCwzzN-ka0XoVDRIoAZ8KzGMNp-dQUjEIdr5iQq6Q3593FCq7JFnhE54-DNZ9e2RtpFn4M");'>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 border-2 border-white dark:border-surface-dark rounded-full"></div>
+</button>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden relative">
+<!-- Sidebar Navigation -->
+<aside class="w-64 bg-surface-light dark:bg-surface-dark border-r border-slate-200 dark:border-slate-800 flex flex-col justify-between p-4 shrink-0 hidden md:flex h-full overflow-y-auto">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<p class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">My Library</p>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined fill-1">folder_open</span>
+<p class="text-sm font-semibold leading-normal">All Recordings</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined">school</span>
+<p class="text-sm font-medium leading-normal">Classroom</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined">groups</span>
+<p class="text-sm font-medium leading-normal">Meeting</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined">mic</span>
+<p class="text-sm font-medium leading-normal">Interview</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined">label</span>
+<p class="text-sm font-medium leading-normal">General</p>
+</a>
+</div>
+<div class="h-px bg-slate-200 dark:bg-slate-800 mx-3"></div>
+<div class="flex flex-col gap-1">
+<p class="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Pinned</p>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-orange-500">star</span>
+<p class="text-sm font-medium leading-normal">Thesis Research</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined text-purple-500">star</span>
+<p class="text-sm font-medium leading-normal">Q4 Planning</p>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-1 mt-auto">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Settings</p>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col min-w-0 overflow-hidden bg-background-light dark:bg-background-dark">
+<div class="flex-1 overflow-y-auto p-8">
+<div class="max-w-[1200px] mx-auto w-full flex flex-col gap-6">
+<!-- Page Header & Filters -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<h1 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight tracking-tight">All Recordings</h1>
+<div class="flex items-center gap-3 flex-wrap">
+<!-- Chips -->
+<div class="flex gap-2">
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-3 pr-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors shadow-sm">
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Template</p>
+<span class="material-symbols-outlined text-slate-400 text-[20px]">expand_more</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-3 pr-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors shadow-sm">
+<p class="text-slate-700 dark:text-slate-200 text-sm font-medium">Status</p>
+<span class="material-symbols-outlined text-slate-400 text-[20px]">expand_more</span>
+</button>
+</div>
+<div class="h-6 w-px bg-slate-300 dark:bg-slate-700 mx-1 hidden sm:block"></div>
+<!-- Sort -->
+<div class="relative">
+<select class="appearance-none flex h-9 w-40 items-center justify-between rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-3 pr-8 text-sm font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-primary/20 hover:bg-slate-50 dark:hover:bg-slate-700 shadow-sm cursor-pointer">
+<option>Newest first</option>
+<option>Oldest first</option>
+<option>Duration (asc)</option>
+<option>Duration (desc)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400 text-[20px]">sort</span>
+</div>
+</div>
+</div>
+<!-- Recording Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Card 1: Completed -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-lg transition-all cursor-pointer">
+<div class="flex justify-between items-start">
+<div class="size-10 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center rounded-full bg-emerald-50 dark:bg-emerald-900/30 px-2 py-1 text-xs font-medium text-emerald-700 dark:text-emerald-400 ring-1 ring-inset ring-emerald-600/20">
+                                        Completed
+                                    </span>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mb-1 group-hover:text-primary transition-colors">Biology 101 Lecture: Cellular Respiration</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Recorded with Classroom Template</p>
+</div>
+<div class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Oct 24, 10:00 AM</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>45m 12s</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Processing -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-lg transition-all cursor-pointer">
+<div class="flex justify-between items-start">
+<div class="size-10 rounded-full bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 rounded-full bg-blue-50 dark:bg-blue-900/30 px-2 py-1 text-xs font-medium text-blue-700 dark:text-blue-400 ring-1 ring-inset ring-blue-600/20">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+</span>
+                                        Processing
+                                    </span>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mb-1 group-hover:text-primary transition-colors">Q3 Marketing Strategy Sync</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Recorded with Meeting Template</p>
+</div>
+<div class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Today, 2:00 PM</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>1h 15m</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Draft -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-lg transition-all cursor-pointer opacity-75 hover:opacity-100">
+<div class="flex justify-between items-start">
+<div class="size-10 rounded-full bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">mic</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center rounded-full bg-slate-100 dark:bg-slate-800 px-2 py-1 text-xs font-medium text-slate-600 dark:text-slate-300 ring-1 ring-inset ring-slate-500/10">
+                                        Draft
+                                    </span>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mb-1 group-hover:text-primary transition-colors">User Interview: John Doe - UX Research</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Recorded with Interview Template</p>
+</div>
+<div class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Oct 20, 11:30 AM</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>30m 05s</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Standard -->
+<div class="group relative flex flex-col gap-4 p-5 rounded-xl bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-800 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-lg transition-all cursor-pointer">
+<div class="flex justify-between items-start">
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">label</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center rounded-full bg-emerald-50 dark:bg-emerald-900/30 px-2 py-1 text-xs font-medium text-emerald-700 dark:text-emerald-400 ring-1 ring-inset ring-emerald-600/20">
+                                        Completed
+                                    </span>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white line-clamp-2 mb-1 group-hover:text-primary transition-colors">Quick Note: Project Ideas</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Recorded with General Template</p>
+</div>
+<div class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span>Oct 18, 09:15 AM</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>5m 30s</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Example Empty State Section (conditionally rendered in a real app) -->
+<!-- 
+                    <div class="flex flex-col items-center justify-center py-20 bg-surface-light dark:bg-surface-dark rounded-xl border border-dashed border-slate-300 dark:border-slate-700 mt-8">
+                        <div class="size-48 bg-contain bg-center bg-no-repeat mb-6 opacity-80" data-alt="Abstract illustration of sound waves and a notebook" style='background-image: url("https://placeholder.pics/svg/400");'></div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">No recordings yet</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-center max-w-sm mb-8">Record your first audio to get AI-powered notes, summaries, and action items.</p>
+                        <button class="flex items-center justify-center gap-2 rounded-lg h-12 px-6 bg-primary hover:bg-primary/90 transition-colors text-white font-bold shadow-md">
+                            <span class="material-symbols-outlined">mic</span>
+                            Start your first recording
+                        </button>
+                    </div> 
+                    -->
+</div>
+<!-- Footer for spacing -->
+<div class="h-12"></div>
+</div>
+</main>
+</div>
+</body></html>
